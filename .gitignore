@@ -1,12 +1,14 @@
-# Logs
+# Logs and build artefacts
 logs
 *.log
 npm-debug.log*
 node_modules
 dist
-dist-ssr
+/public
+vite
 *.local
-trace/
+/coverage
+/trace
 
 # Editor directories and files
 .nova

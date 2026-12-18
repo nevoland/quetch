@@ -5,7 +5,6 @@ import type {
   NormalizedPathFieldSettings,
   QuerySettings,
 } from "../types";
-
 import { escapeRegex } from "./escapeRegex.js";
 import { sameField } from "./sameField.js";
 

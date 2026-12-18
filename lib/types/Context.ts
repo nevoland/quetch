@@ -1,5 +1,4 @@
 import type { SELF } from "../constants/SELF.js";
-
 import type { Primitive } from "./Primitive.js";
 
 /**

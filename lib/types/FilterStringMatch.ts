@@ -1,5 +1,4 @@
 import type { CACHE } from "../constants/CACHE.js";
-
 import type { FieldFiltered } from "./FieldFiltered";
 import type { Value } from "./Value";
 

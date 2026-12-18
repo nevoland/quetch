@@ -1,14 +1,12 @@
 import { CACHE } from "../constants/CACHE.js";
-import type { QuerySettings } from "../types/QuerySettings.js";
 import type { Filter, FilterString } from "../types.js";
-
+import type { QuerySettings } from "../types/QuerySettings.js";
 import { get } from "./get.js";
 
 const { isArray } = Array;
 
 function valueFromFilter<T>(value: T, filter: Filter<T>): any {
   if ("valueField" in filter) {
-    filter.valueField;
     return get<T, any>(value, filter.valueField) as any;
   }
   return (filter as any).value;
@@ -70,7 +68,6 @@ export function testFilter<T>(
     case "equal": {
       const rightValue = valueFromFilter(value, filter as Filter<any>);
       if (isArray(rightValue)) {
-        filter.field;
         const leftValue = get<T, any>(value, filter.field);
         if (!isArray(leftValue)) {
           return false;

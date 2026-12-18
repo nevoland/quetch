@@ -1,5 +1,4 @@
 import type { CACHE } from "../constants/CACHE.js";
-
 import type { IntrinsicFilter } from "./IntrinsicFilter.js";
 
 /**

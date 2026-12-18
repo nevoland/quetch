@@ -1,5 +1,4 @@
 import type { Field } from "../types";
-
 import { sameField } from "./sameField.js";
 
 /**

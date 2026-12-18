@@ -1,7 +1,6 @@
 import { expect, test } from "vitest";
 
 import { SELF } from "../constants.js";
-
 import { filterFromValue } from "./filterFromValue.js";
 
 test("returns filter from context", () => {

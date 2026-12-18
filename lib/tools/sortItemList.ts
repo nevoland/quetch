@@ -1,7 +1,6 @@
 import { EMPTY_OBJECT } from "unchangeable";
 
 import type { Order, QuerySettings } from "../types";
-
 import { get } from "./get.js";
 import { normalizeOrder } from "./normalizeOrder.js";
 
