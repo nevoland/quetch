@@ -14,8 +14,8 @@ export function normalizeOrder<T>(order: Order<T>): {
 } {
   if (isArray(order) || typeof order !== "object") {
     return {
-      field: order as any,
       descending: false,
+      field: order as any,
     };
   }
   return order as ReturnType<typeof normalizeOrder<T>>;

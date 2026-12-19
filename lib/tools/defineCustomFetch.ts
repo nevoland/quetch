@@ -1,5 +1,4 @@
 import type { Handler, Query, Result } from "../types";
-
 import { cork } from "./cork.js";
 
 /**

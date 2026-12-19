@@ -6,7 +6,6 @@ import type {
   Query,
   Result,
 } from "../types.js";
-
 import { filterFromValue } from "./filterFromValue.js";
 import { sortItemList } from "./sortItemList.js";
 import { testFilter } from "./testFilter.js";

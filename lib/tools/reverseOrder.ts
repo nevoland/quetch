@@ -1,5 +1,4 @@
 import type { Field, Order } from "../types";
-
 import { normalizeOrder } from "./normalizeOrder.js";
 
 /**
@@ -14,7 +13,7 @@ export function reverseOrder<T>(order: Order<T>): {
 } {
   const normalizedOrder = normalizeOrder(order);
   return {
-    field: normalizedOrder.field,
     descending: !normalizedOrder.descending,
+    field: normalizedOrder.field,
   };
 }

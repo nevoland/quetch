@@ -1,4 +1,3 @@
-/* eslint-disable line-comment-position */
 import type { Field } from "./Field";
 import type { IntersectUnion } from "./IntersectUnion";
 import type { Prettify } from "./Prettify";
@@ -19,7 +18,7 @@ type PickFields<T, F extends readonly Field<T>[]> = [unknown] extends [T]
       : [F] extends [readonly [infer J, ...infer R]]
         ? Merge<
             | // J is a single key
-            ([J] extends [keyof T]
+              ([J] extends [keyof T]
                 ? PickField<T, J, T[J]>
                 : // J is a path
                   [J] extends [readonly [infer K, ...infer S]]

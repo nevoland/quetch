@@ -1,9 +1,8 @@
 import { expect, test } from "vitest";
 
-import { CACHE } from "../constants/CACHE.js";
 import { SELF } from "../constants.js";
+import { CACHE } from "../constants/CACHE.js";
 import type { FilterChildren } from "../types.js";
-
 import { filterFromValue } from "./filterFromValue.js";
 import { querySettings } from "./querySettings.js";
 import { testFilter } from "./testFilter.js";
@@ -73,12 +72,12 @@ test("tests filter lists", () => {
   expect(
     testFilter(
       {
-        operator: "any",
-        value: [
-          { field: "a", operator: "equal", value: "foo" },
-          { field: "c", operator: "equal", value: "baz" },
-        ],
         min: 2,
+        operator: "any",
+        value: [
+          { field: "a", operator: "equal", value: "foo" },
+          { field: "c", operator: "equal", value: "baz" },
+        ],
       },
       { a: "foo", b: "bar", c: "baz" },
     ),
@@ -86,13 +85,13 @@ test("tests filter lists", () => {
   expect(
     testFilter(
       {
-        operator: "any",
-        value: [
-          { field: "a", operator: "equal", value: "foo" },
-          { field: "c", operator: "equal", value: "baz" },
-        ],
-        min: 1,
         max: 2,
+        min: 1,
+        operator: "any",
+        value: [
+          { field: "a", operator: "equal", value: "foo" },
+          { field: "c", operator: "equal", value: "baz" },
+        ],
       },
       { a: "foo", b: "bar", c: "baz" },
     ),
@@ -100,12 +99,12 @@ test("tests filter lists", () => {
   expect(
     testFilter(
       {
+        max: 1,
         operator: "any",
         value: [
           { field: "a", operator: "equal", value: "foo" },
           { field: "c", operator: "equal", value: "baz" },
         ],
-        max: 1,
       },
       { a: "foo", b: "bar", c: "baz" },
     ),
@@ -357,7 +356,7 @@ test("tests filter with children predicates", () => {
   ).toBe(true);
   expect(
     testFilter(
-      { operator: "children", value: { id: "a" }, minDepth: 0 },
+      { minDepth: 0, operator: "children", value: { id: "a" } },
       { id: "a" },
     ),
   ).toBe(true);

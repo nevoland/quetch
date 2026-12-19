@@ -1,12 +1,14 @@
 {
   "compilerOptions": {
-    "target": "ES2023",
+    "target": "es2023",
     "useDefineForClassFields": true,
-    "module": "Preserve",
-    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "preserve",
+    "lib": ["es2023", "DOM", "DOM.Iterable"],
+    "types": ["node"],
     "skipLibCheck": true,
     "noErrorTruncation": true,
 
+    "erasableSyntaxOnly": true,
     "moduleDetection": "force",
     "moduleResolution": "Bundler",
     "allowImportingTsExtensions": true,

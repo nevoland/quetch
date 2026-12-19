@@ -1,5 +1,4 @@
 import type { FieldFiltered, FilterStringMatch } from "../types.js";
-
 import { escapeRegex } from "./escapeRegex.js";
 
 /**

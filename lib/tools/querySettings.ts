@@ -1,7 +1,6 @@
 import { EMPTY_OBJECT } from "unchangeable";
 
 import type { NormalizedPathFieldSettings, QuerySettings } from "../types";
-
 import { comparatorFieldValues } from "./comparatorFieldValues.js";
 import { transformerFilterChildren } from "./transformerFilterChildren.js";
 /**

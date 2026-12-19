@@ -1,7 +1,6 @@
 import { expect, test } from "vitest";
 
 import { SELF } from "../constants.js";
-
 import { queryItemList } from "./queryItemList.js";
 
 test("queries a single item", () => {
@@ -48,29 +47,29 @@ test("queries primitive objects", () => {
   ).toEqual(3);
   expect(
     queryItemList({
-      type: [3, 2, 4, 9, 1, 2],
       context: {
         [SELF]: 9,
       },
+      type: [3, 2, 4, 9, 1, 2],
     }),
   ).toEqual(9);
   expect(
     queryItemList({
-      type: [3, 2, 4, 9, 1, 2],
       multiple: true,
       order: [SELF],
+      type: [3, 2, 4, 9, 1, 2],
     }),
   ).toEqual([1, 2, 2, 3, 4, 9]);
   expect(
     queryItemList({
-      type: [3, 2, 4, 9, 1, 2],
-      multiple: true,
-      order: [SELF],
       filter: {
         field: SELF,
         operator: "greaterThan",
         value: 3,
       },
+      multiple: true,
+      order: [SELF],
+      type: [3, 2, 4, 9, 1, 2],
     }),
   ).toEqual([4, 9]);
 });
@@ -206,12 +205,12 @@ test("aggregates items", () => {
   expect(
     queryItemList({
       aggregator: {
-        operator: "index",
         filter: {
           field: "a",
           operator: "greaterThan",
           value: 3,
         },
+        operator: "index",
       },
       context: {
         c: "a",
@@ -236,12 +235,12 @@ test("aggregates items", () => {
   expect(
     queryItemList({
       aggregator: {
-        operator: "index",
         filter: {
           field: "a",
           operator: "greaterThan",
           value: 3,
         },
+        operator: "index",
       },
       context: {
         c: "a",
@@ -251,8 +250,8 @@ test("aggregates items", () => {
         operator: "greaterThan",
         value: 1,
       },
-      offset: 1,
       method: "aggregate",
+      offset: 1,
       type: [
         { a: 1, c: "a" },
         { a: 2, c: "a" },

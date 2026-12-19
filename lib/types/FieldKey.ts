@@ -1,5 +1,4 @@
 import type { SELF } from "../constants/SELF.ts";
-
 import type { Primitive } from "./Primitive";
 
 /**

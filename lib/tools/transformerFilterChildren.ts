@@ -6,7 +6,6 @@ import type {
   FilterStringMatch,
   NormalizedPathFieldSettings,
 } from "../types";
-
 import { filterChildren } from "./filterChildren.js";
 import { get } from "./get.js";
 
