@@ -78,7 +78,7 @@
     "typescript": "^5.7.2",
     "vite": "^5.4.10",
     "vite-plugin-module-list": "^2.2.2",
-    "vitest": "^2.1.4"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "futurise": "^1.9.1",
