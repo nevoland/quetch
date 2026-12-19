@@ -73,7 +73,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "futurise": "^1.9.1",
+    "futurise": "^2.1.0",
     "unchangeable": "^2.2.0"
   }
 }
