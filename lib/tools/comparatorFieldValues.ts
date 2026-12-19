@@ -8,6 +8,8 @@ import type {
 import { escapeRegex } from "./escapeRegex.js";
 import { sameField } from "./sameField.js";
 
+const UNICODE_FIELD_SEPARATOR = "\uFFFE";
+
 /**
  * Returns a function that transforms a `FilterChildren` into a `FilterStringMatch`.
  *
@@ -39,11 +41,11 @@ export function comparatorFieldValues<T>({
     }
     const normalizedA = (a as string).replaceAll?.(
       fieldSeparatorRegexp,
-      "\x00",
+      UNICODE_FIELD_SEPARATOR,
     );
     const normalizedB = (b as string).replaceAll?.(
       fieldSeparatorRegexp,
-      "\x00",
+      UNICODE_FIELD_SEPARATOR,
     );
     if (collator) {
       const comparison = collator.compare(normalizedA, normalizedB);
